@@ -29,6 +29,7 @@
 | [1393-capital-gainloss](https://github.com/AbhishekG-cloud/leetcode-solutions/tree/master/1393-capital-gainloss) |
 | [1587-bank-account-summary-ii](https://github.com/AbhishekG-cloud/leetcode-solutions/tree/master/1587-bank-account-summary-ii) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/AbhishekG-cloud/leetcode-solutions/tree/master/1633-percentage-of-users-attended-a-contest) |
+| [1757-recyclable-and-low-fat-products](https://github.com/AbhishekG-cloud/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1907-count-salary-categories](https://github.com/AbhishekG-cloud/leetcode-solutions/tree/master/1907-count-salary-categories) |
 | [3421-find-students-who-improved](https://github.com/AbhishekG-cloud/leetcode-solutions/tree/master/3421-find-students-who-improved) |
 | [3475-dna-pattern-recognition](https://github.com/AbhishekG-cloud/leetcode-solutions/tree/master/3475-dna-pattern-recognition) |
